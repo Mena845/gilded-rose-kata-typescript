@@ -1,6 +1,6 @@
 import { Item, GildedRose } from '@/gilded-rose';
 import { LegacyGildedRose } from '../legacy/legacy-gilded-rose';
-import { describe, it } from 'node:test';
+import { describe, it, expect } from '@jest/globals';
 
 describe('Golden master', () => {
   it('se comporte comme le code legacy', () => {
@@ -28,13 +28,3 @@ describe('Golden master', () => {
     expect(checked).toBeGreaterThan(10000);
   });
 });
-
-function expect(checked: number) {
-  return {
-    toBeGreaterThan(expected: number) {
-      if (checked <= expected) {
-        throw new Error(`Attendu ${checked} à être supérieur à ${expected}`);
-      }
-    },
-  };
-}
