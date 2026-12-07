@@ -7,7 +7,6 @@ export class BackstagePassUpdater extends AbstractItemUpdater {
       item.quality = MIN_QUALITY;
       return;
     }
-    // sellIn a déjà été décrémenté
     if (item.sellIn < 5) {
       this.increaseQuality(item, 3);
     } else if (item.sellIn < 10) {
